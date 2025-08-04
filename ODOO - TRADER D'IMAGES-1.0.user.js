@@ -4,7 +4,7 @@
 // @version      1.0
 // @description  Amélioration de ODOO pour les équipes de Trader d'Images
 // @author       Teddy BURGUN
-// @match        *://*/web*
+// @match        *://traderdimages.odoo-oci.fr/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=odoo.com
 // @grant        GM_addStyle
 // @license      TRADERDIMAGES
