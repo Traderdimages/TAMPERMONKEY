@@ -8,8 +8,8 @@
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=odoo.com
 // @grant        GM_addStyle
 // @license      TRADERDIMAGES
-// @updateURL   https://votredomaine.com/scripts/Odoo_Compact_Reorder_View.user.js
-// @downloadURL https://votredomaine.com/scripts/Odoo_Compact_Reorder_View.user.js
+// @updateURL    https://github.com/Traderdimages/TAMPERMONKEY/raw/refs/heads/main/ODOO%20-%20TRADER%20D'IMAGES-1.0.user.js
+// @downloadURL  https://github.com/Traderdimages/TAMPERMONKEY/raw/refs/heads/main/ODOO%20-%20TRADER%20D'IMAGES-1.0.user.js
 // ==/UserScript==
 
 (function() {
